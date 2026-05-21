@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Violent Stars</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      width:100%;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      background:#000;
+    }
+
+    .container{
+      position:relative;
+      width:100%;
+      max-width:430px;
+      height:100vh;
+      overflow:hidden;
+    }
+
+    /* FOTO BACKGROUND TETAP UTUH */
+    .bg{
+      position:absolute;
+      inset:0;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      z-index:1;
+    }
+
+    /* OVERLAY GELAP */
+    .overlay{
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.45);
+      z-index:2;
+    }
+
+    .content{
+      position:relative;
+      z-index:3;
+      width:100%;
+      height:100%;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:20px;
+    }
+
+    .top-url{
+      margin-top:10px;
+      background:rgba(0,0,0,0.7);
+      padding:18px 35px;
+      border-radius:0 0 25px 25px;
+      color:white;
+      letter-spacing:4px;
+      font-size:18px;
+      text-align:center;
+      backdrop-filter:blur(5px);
+    }
+
+    .card{
+      margin-top:120px;
+      width:100%;
+      background:rgba(255,255,255,0.06);
+      border:2px solid rgba(255,255,255,0.2);
+      border-radius:40px;
+      padding:30px 25px;
+      backdrop-filter:blur(8px);
+      text-align:center;
+    }
+
+    .logo{
+      width:230px;
+      border-radius:35px;
+      margin-top:-150px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    h1{
+      color:white;
+      font-size:58px;
+      font-weight:800;
+      margin-top:15px;
+      line-height:1;
+    }
+
+    h2{
+      color:#d9d9d9;
+      font-size:28px;
+      letter-spacing:6px;
+      margin-bottom:35px;
+    }
+
+    .btn{
+      width:100%;
+      display:block;
+      padding:22px;
+      margin:20px 0;
+      border-radius:18px;
+      text-decoration:none;
+      color:white;
+      font-size:20px;
+      letter-spacing:6px;
+      background:linear-gradient(
+        90deg,
+        rgba(255,255,255,0.35),
+        rgba(255,255,255,0.08)
+      );
+      border:1px solid rgba(255,255,255,0.15);
+      backdrop-filter:blur(6px);
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.03);
+      background:linear-gradient(
+        90deg,
+        rgba(255,255,255,0.5),
+        rgba(255,255,255,0.15)
+      );
+    }
+
+    @media(max-width:500px){
+      h1{
+        font-size:42px;
+      }
+
+      h2{
+        font-size:22px;
+      }
+
+      .logo{
+        width:200px;
+      }
+
+      .btn{
+        font-size:18px;
+        letter-spacing:4px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- FOTO ASLI -->
+    <img src="1000588999.png" class="bg">
+
+    <div class="overlay"></div>
+
+    <div class="content">
+
+      <div class="top-url">
+        REALLVIOLENTSTORE.COM
+      </div>
+
+      <div class="card">
+
+        <!-- FOTO LOGO -->
+        <img src="1000588999.png" class="logo">
+
+        <h1>Violent stars</h1>
+        <h2>Owner Danyl</h2>
+
+        <!-- BUTTON -->
+        <a class="btn"
+        href="https://wa.me/message/JKT3HA6Y7ISTD1"
+        target="_blank">
+        WA ADMIN I
+        </a>
+
+        <a class="btn"
+        href="https://wa.me/message/JKT3HA6Y7ISTD1"
+        target="_blank">
+        WA ADMIN II
+        </a>
+
+        <a class="btn"
+        href="https://whatsapp.com/channel/0029Vb7etLFGufIuwcnr8F0N"
+        target="_blank">
+        STOCK AKUN
+        </a>
+
+        <a class="btn"
+        href="https://whatsapp.com/channel/0029Vb81NdO17Emz7DOB6634B"
+        target="_blank">
+        TESTI VIOLENT
+        </a>
+
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
